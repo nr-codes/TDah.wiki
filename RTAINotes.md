@@ -22,4 +22,4 @@ RTAI Compatible Hardware:
 
 * It appears that our new rtos will be the [pre-emptible kernel](http://rt.wiki.kernel.org/index.php/Main_Page) at kernel.org.
 
-(see https://code.google.com/archive/p/lims-hsv-system/wikis/RTAINotes.wiki for original post)
+(see https://code.google.com/archive/p/lims-hsv-system/wikis/RTAINotes.wiki for original post.)
