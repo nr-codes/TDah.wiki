@@ -63,6 +63,3 @@ Now that you have a fully working installation feel free to modify or exclude ma
   *Launch PFRemote from the Desktop and reset the camera to its factory defaults.
   * Optionally, see if the camera is working normally in the microDisplay application, which is part of the Silicon Software SDK + Driver installation.
   * Rerun your program. It should now work.
-
-
-(see https://code.google.com/archive/p/lims-hsv-system/wikis/Installation.wiki for original post.)
