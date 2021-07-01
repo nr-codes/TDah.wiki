@@ -21,5 +21,3 @@ RTAI Compatible Hardware:
 * The different Linux [real-time approaches](http://www.ibm.com/developerworks/linux/library/l-real-time-linux/)
 
 * It appears that our new rtos will be the [pre-emptible kernel](http://rt.wiki.kernel.org/index.php/Main_Page) at kernel.org.
-
-(see https://code.google.com/archive/p/lims-hsv-system/wikis/RTAINotes.wiki for original post.)
